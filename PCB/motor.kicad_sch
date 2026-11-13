@@ -413,24 +413,6 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at 25.4 -25.4 180)
-					(length 2.54)
-					(name "INDEX"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "M"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin output line
 					(at 25.4 -22.86 180)
 					(length 2.54)
@@ -2192,9 +2174,6 @@
 		)
 		(pin "11"
 			(uuid "af69330c-d8c8-4c60-91c3-a960acc5f693")
-		)
-		(pin "M"
-			(uuid "f358b092-33cf-4277-b2a9-48555ce21ee6")
 		)
 		(pin "10"
 			(uuid "22f16585-6de7-47dd-a0dd-a20202a61100")
