@@ -851,12 +851,12 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:D_TVS_Small"
+		(symbol "Device:D_Zener_Small"
 			(pin_numbers
 				(hide yes)
 			)
 			(pin_names
-				(offset 1.016)
+				(offset 0.254)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -865,7 +865,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "D"
-				(at 0 2.54 0)
+				(at 0 2.286 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -874,8 +874,8 @@
 					)
 				)
 			)
-			(property "Value" "D_TVS_Small"
-				(at 0 -2.54 0)
+			(property "Value" "D_Zener_Small"
+				(at 0 -2.286 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -885,7 +885,7 @@
 				)
 			)
 			(property "Footprint" ""
-				(at 0 0 0)
+				(at 0 0 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -896,6 +896,17 @@
 				)
 			)
 			(property "Datasheet" ""
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Zener diode, small symbol"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -906,18 +917,7 @@
 					)
 				)
 			)
-			(property "Description" "Bidirectional transient-voltage-suppression diode, small symbol"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode TVS thyrector"
+			(property "ki_keywords" "diode"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -939,10 +939,10 @@
 					)
 				)
 			)
-			(symbol "D_TVS_Small_0_1"
+			(symbol "D_Zener_Small_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.016) (xy -1.27 -1.016) (xy 1.27 1.016) (xy 1.27 -1.016) (xy -1.27 1.016)
+						(xy -0.254 1.016) (xy -0.762 1.016) (xy -0.762 -1.016)
 					)
 					(stroke
 						(width 0.254)
@@ -954,7 +954,19 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 0) (xy 1.27 0)
+						(xy 0.762 1.016) (xy -0.762 0) (xy 0.762 -1.016) (xy 0.762 1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0) (xy -0.762 0)
 					)
 					(stroke
 						(width 0)
@@ -964,24 +976,12 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 0.508 1.016) (xy 0 1.016) (xy 0 -1.016) (xy -0.508 -1.016)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 			)
-			(symbol "D_TVS_Small_1_1"
+			(symbol "D_Zener_Small_1_1"
 				(pin passive line
 					(at -2.54 0 0)
-					(length 1.27)
-					(name "A1"
+					(length 1.778)
+					(name "K"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -998,8 +998,8 @@
 				)
 				(pin passive line
 					(at 2.54 0 180)
-					(length 1.27)
-					(name "A2"
+					(length 1.778)
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1984,34 +1984,34 @@
 		(uuid "05ea6b88-63ac-4e8b-aaff-8a1f77493f1b")
 	)
 	(junction
+		(at 157.48 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1f12e743-32c8-401e-a18f-e2fe043be4d1")
+	)
+	(junction
 		(at 68.58 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "398300f6-1811-47f3-a3a1-318c2cc010f9")
 	)
 	(junction
-		(at 76.2 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "46e35885-a6f8-4205-8c5e-588b1cfe48cc")
-	)
-	(junction
 		(at 157.48 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9909eb2d-263e-462f-9911-922083f73354")
+		(uuid "a2546406-7db9-44b2-b52a-8d473328d45e")
 	)
 	(junction
-		(at 157.48 106.68)
+		(at 76.2 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "cb690826-9118-4f79-a1a8-f47bf06388a4")
+		(uuid "bd905ea7-94db-4a9c-b587-946e3d3e6d89")
 	)
 	(junction
 		(at 76.2 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e0a8b625-3cfc-4e05-9134-d23d843ad3ea")
+		(uuid "f1b6a7e7-db6e-490a-a51b-6c94f763a19a")
 	)
 	(bus_entry
 		(at 199.39 139.7)
@@ -2079,16 +2079,6 @@
 		)
 		(uuid "11b2ecea-2b61-47dc-a99a-3131cf8e0ff1")
 	)
-	(wire
-		(pts
-			(xy 157.48 106.68) (xy 165.1 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14674e2d-0e4c-4ec0-923c-4267a431029f")
-	)
 	(bus
 		(pts
 			(xy 171.45 120.65) (xy 171.45 127)
@@ -2098,6 +2088,16 @@
 			(type default)
 		)
 		(uuid "34085a2b-fa59-44dd-91d9-258df89cce64")
+	)
+	(wire
+		(pts
+			(xy 76.2 139.7) (xy 88.9 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d9acffd-8e63-4485-a622-fe265f5b93b0")
 	)
 	(wire
 		(pts
@@ -2191,13 +2191,13 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 139.7) (xy 88.9 139.7)
+			(xy 157.48 83.82) (xy 165.1 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "92883bc6-fba2-4fb9-b02a-13ea386a52ff")
+		(uuid "8d8ab408-ab59-4e57-a47d-09f0ae14101a")
 	)
 	(wire
 		(pts
@@ -2259,16 +2259,6 @@
 		)
 		(uuid "a9aba988-0757-4eeb-ad28-378171ae3ce3")
 	)
-	(wire
-		(pts
-			(xy 157.48 83.82) (xy 165.1 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b0efe3c5-c6f6-421a-8c0f-d646ce31574f")
-	)
 	(bus
 		(pts
 			(xy 134.62 114.3) (xy 134.62 120.65)
@@ -2327,7 +2317,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ca78ba6a-5b8b-4a51-bcf4-065c1c75dbca")
+		(uuid "bf7c1e04-4546-48b1-a229-649b27f93cb1")
 	)
 	(wire
 		(pts
@@ -2378,6 +2368,16 @@
 			(type default)
 		)
 		(uuid "fca979a0-63b9-412e-85cc-77c456048247")
+	)
+	(wire
+		(pts
+			(xy 157.48 106.68) (xy 165.1 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe6b773c-260d-43e0-a918-cbf4bc658241")
 	)
 	(label "M13"
 		(at 207.01 137.16 90)
@@ -2502,9 +2502,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_TVS_Small")
+		(lib_id "Device:D_Zener_Small")
 		(at 157.48 109.22 270)
-		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2514,7 +2513,7 @@
 		(dnp no)
 		(uuid "0a21ff1a-5045-43d0-abae-c475b9d10e93")
 		(property "Reference" "D3"
-			(at 154.94 107.9499 90)
+			(at 154.94 110.4901 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2525,7 +2524,7 @@
 			)
 		)
 		(property "Value" "SMF5.0A"
-			(at 154.94 110.4899 90)
+			(at 154.94 107.9501 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2536,7 +2535,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123F"
-			(at 157.48 109.22 0)
+			(at 157.48 109.22 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2547,7 +2546,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 157.48 109.22 0)
+			(at 157.48 109.22 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2557,7 +2556,7 @@
 				)
 			)
 		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode, small symbol"
+		(property "Description" "Zener diode, small symbol"
 			(at 157.48 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -2819,8 +2818,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_TVS_Small")
-		(at 76.2 142.24 90)
+		(lib_id "Device:D_Zener_Small")
+		(at 76.2 142.24 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2838,7 +2837,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "SMAJ5A"
@@ -2849,11 +2848,11 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 76.2 142.24 0)
+			(at 76.2 142.24 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2864,7 +2863,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 142.24 0)
+			(at 76.2 142.24 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2874,7 +2873,7 @@
 				)
 			)
 		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode, small symbol"
+		(property "Description" "Zener diode, small symbol"
 			(at 76.2 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -3303,9 +3302,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_TVS_Small")
+		(lib_id "Device:D_Zener_Small")
 		(at 157.48 86.36 270)
-		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3315,7 +3313,7 @@
 		(dnp no)
 		(uuid "6dca0431-478d-4b48-abc8-12bf0a2dbafa")
 		(property "Reference" "D2"
-			(at 154.94 85.0899 90)
+			(at 154.94 87.6301 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3326,7 +3324,7 @@
 			)
 		)
 		(property "Value" "SMF5.0A"
-			(at 154.94 87.6299 90)
+			(at 154.94 85.0901 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3337,7 +3335,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123F"
-			(at 157.48 86.36 0)
+			(at 157.48 86.36 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3348,7 +3346,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 157.48 86.36 0)
+			(at 157.48 86.36 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3358,7 +3356,7 @@
 				)
 			)
 		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode, small symbol"
+		(property "Description" "Zener diode, small symbol"
 			(at 157.48 86.36 0)
 			(hide yes)
 			(show_name no)
